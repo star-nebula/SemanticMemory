@@ -6,6 +6,8 @@
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 [![star-nebula/SemanticMemory MCP server](https://glama.ai/mcp/servers/star-nebula/SemanticMemory/badges/score.svg)](https://glama.ai/mcp/servers/star-nebula/SemanticMemory)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-star-nebula-semanticmemory-30106faa/badge.svg)](https://www.tensorblock.co/mcp/servers/github-star-nebula-semanticmemory-30106faa)
+
 SemanticMemory 是一个 evidence-first、local-first 的“当前事实与任务”存储层。
 它把 Agent 现在应当相信的 claim、仍需执行的 task 保存为可读 Markdown，并通过
 轻量 CLI 与 MCP stdio server 提供访问。
