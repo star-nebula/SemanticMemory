@@ -6,6 +6,8 @@
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 [![star-nebula/SemanticMemory MCP server](https://glama.ai/mcp/servers/star-nebula/SemanticMemory/badges/score.svg)](https://glama.ai/mcp/servers/star-nebula/SemanticMemory)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-star-nebula-semanticmemory-30106faa/badge.svg)](https://www.tensorblock.co/mcp/servers/github-star-nebula-semanticmemory-30106faa)
+
 SemanticMemory is an evidence-first, local-first store for the facts and tasks an
 AI agent should treat as current. It keeps claims and tasks in readable Markdown
 and exposes them through a small CLI and an MCP stdio server.
